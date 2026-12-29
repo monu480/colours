@@ -1,0 +1,183 @@
+{
+  "url": "https://colours-of-hope-website.vercel.app/",
+  "text": "Colours of Hope\nAcceptance ★ Patience ★ UnderstandingHomeAbout UsOur StoryVision & MissionOur DirectorWhy We're DifferentOur TeamServicesAssessmentsAcademic SkillsDaily LivingSocial SkillsExecutive FunctioningOccupational TherapyThe Smile SquadParental CounsellingGalleryWho We HelpAnnouncementsGet in Touch\nWhere Every Child Is Understood, Loved and Accepted\nA space where children of unique mindsets, capabilities and differences come together.Explore Our Services\n'Colours of Hope' started in December 2018 with a vision to have a place where every child is understood, loved and accepted the way they are. A space where children of unique mindsets, capabilities and differences come together.\nWhat We Offer\nHolistic programs designed around each child's unique strengths and needs.📚\nAcademic Skill Development\nStructured programs in English, Hindi and Math tailored to each child's learning style.🤲\nOccupational Therapy\nFine motor, sensory integration, gross motor, and oromotor programs led by trained therapists.🌟\nSocial Skills Training\nBuilding confidence, communication, and connection through guided social interactions.🏠\nActivities of Daily Living\nTeaching self-care, independence, and life skills for greater confidence at home and in the world.🧠\nCognitive Skills Development & Executive Functioning\nBuilding planning, organisation, attention, and emotional regulation skills that shape how children navigate school and daily life.😊\nThe Smile Squad (CDP)\nCommunity Development Programs bringing children together for group-based learning, play, and a sense of belonging.🤝\nParental Counselling & Guidance\nFree and paid counselling sessions to help parents and caregivers build resilience, manage burnout, and advocate for their child.View All Services\nFree Program\nFree Parent Support Program every Saturday — online and offline. Because when parents grow, children flourish.\nEvery journey here begins with understanding. Learn how Colours of Hope came to be.Our Story→\nWhere every child is understood, loved and accepted\nQuick Links\nAbout Us\nServices\nWho We Help\nContact\nContact\nJaipur, Rajasthan, India\n© 2026 Colours of Hope. All rights reserved.\nWebsite developed by Nagarjun Gopalakrishna",
+  "links": [
+    {
+      "class": "flex flex-col items-center shrink-0",
+      "href": "/"
+    },
+    {
+      "class": "px-3 py-2 rounded-lg text-sm font-medium transition-colors text-slate-600 hover:bg-orange-50 hover:text-orange-700",
+      "href": "/"
+    },
+    {
+      "class": "flex items-center gap-1 px-3 py-2 rounded-lg text-sm font-medium transition-colors text-slate-600 hover:bg-green-50 hover:text-green-700",
+      "href": "/about"
+    },
+    {
+      "class": "block px-4 py-2 text-sm text-slate-600 transition-colors hover:bg-green-50 hover:text-green-700",
+      "href": "/about#story"
+    },
+    {
+      "class": "block px-4 py-2 text-sm text-slate-600 transition-colors hover:bg-green-50 hover:text-green-700",
+      "href": "/about#vision"
+    },
+    {
+      "class": "block px-4 py-2 text-sm text-slate-600 transition-colors hover:bg-green-50 hover:text-green-700",
+      "href": "/about#director"
+    },
+    {
+      "class": "block px-4 py-2 text-sm text-slate-600 transition-colors hover:bg-green-50 hover:text-green-700",
+      "href": "/about#different"
+    },
+    {
+      "class": "block px-4 py-2 text-sm text-slate-600 transition-colors hover:bg-green-50 hover:text-green-700",
+      "href": "/about#team"
+    },
+    {
+      "class": "flex items-center gap-1 px-3 py-2 rounded-lg text-sm font-medium transition-colors text-slate-600 hover:bg-blue-50 hover:text-blue-700",
+      "href": "/services"
+    },
+    {
+      "class": "block px-4 py-2 text-sm text-slate-600 transition-colors hover:bg-blue-50 hover:text-blue-700",
+      "href": "/services#assessments"
+    },
+    {
+      "class": "block px-4 py-2 text-sm text-slate-600 transition-colors hover:bg-blue-50 hover:text-blue-700",
+      "href": "/services#academic"
+    },
+    {
+      "class": "block px-4 py-2 text-sm text-slate-600 transition-colors hover:bg-blue-50 hover:text-blue-700",
+      "href": "/services#adl"
+    },
+    {
+      "class": "block px-4 py-2 text-sm text-slate-600 transition-colors hover:bg-blue-50 hover:text-blue-700",
+      "href": "/services#social"
+    },
+    {
+      "class": "block px-4 py-2 text-sm text-slate-600 transition-colors hover:bg-blue-50 hover:text-blue-700",
+      "href": "/services#executive-functioning"
+    },
+    {
+      "class": "block px-4 py-2 text-sm text-slate-600 transition-colors hover:bg-blue-50 hover:text-blue-700",
+      "href": "/services#ot"
+    },
+    {
+      "class": "block px-4 py-2 text-sm text-slate-600 transition-colors hover:bg-blue-50 hover:text-blue-700",
+      "href": "/services#smile-squad"
+    },
+    {
+      "class": "block px-4 py-2 text-sm text-slate-600 transition-colors hover:bg-blue-50 hover:text-blue-700",
+      "href": "/services#parental-counselling"
+    },
+    {
+      "class": "px-3 py-2 rounded-lg text-sm font-medium transition-colors text-slate-600 hover:bg-yellow-50 hover:text-yellow-700",
+      "href": "/gallery"
+    },
+    {
+      "class": "px-3 py-2 rounded-lg text-sm font-medium transition-colors text-slate-600 hover:bg-violet-50 hover:text-violet-700",
+      "href": "/who-we-help"
+    },
+    {
+      "class": "px-3 py-2 rounded-lg text-sm font-medium transition-colors text-slate-600 hover:bg-pink-50 hover:text-pink-700",
+      "href": "/#announcements"
+    },
+    {
+      "class": "ml-2 bg-orange-400 hover:bg-orange-500 text-white text-sm font-semibold px-4 py-2 rounded-xl transition-colors",
+      "href": "/contact"
+    },
+    {
+      "class": "inline-block bg-orange-400 hover:bg-orange-500 text-white font-semibold px-8 py-4 rounded-2xl text-base shadow-lg transition-colors",
+      "href": "/services"
+    },
+    {
+      "class": "inline-block text-teal-700 border border-teal-600 hover:bg-teal-600 hover:text-white font-semibold px-6 py-3 rounded-xl transition-colors text-sm",
+      "href": "/services"
+    },
+    {
+      "class": "inline-block bg-pink-600 hover:bg-pink-700 text-white font-semibold px-7 py-3 rounded-xl transition-colors text-sm",
+      "href": "/about"
+    },
+    {
+      "href": "https://www.instagram.com/cohspecialeducationcenter?igsh=MWpkaGcyaXgycWw3Mg==",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "aria-label": "Instagram",
+      "class": "text-slate-400 hover:text-white transition-colors"
+    },
+    {
+      "href": "https://www.facebook.com/SpecialEducationNeedsGroup",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "aria-label": "Facebook",
+      "class": "text-slate-400 hover:text-white transition-colors"
+    },
+    {
+      "href": "https://www.linkedin.com/in/yashwardhini-chauhan-340a8810b/",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "aria-label": "LinkedIn",
+      "class": "text-slate-400 hover:text-white transition-colors"
+    },
+    {
+      "href": "https://x.com/coh83652?t=bMvb0PiIdy04FokQuWqUng&s=08",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "aria-label": "X (Twitter)",
+      "class": "text-slate-400 hover:text-white transition-colors"
+    },
+    {
+      "href": "https://open.spotify.com/episode/2FDYu7L6scRVHRitC8sGP1?si=W_NS_l7mRuCCv_AYmFY4mg&context=spotify%3Ashow%3A1iSABlXMLocVnU20ywQqKu",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "aria-label": "Spotify — Ummed ki Udaan",
+      "class": "text-slate-400 hover:text-white transition-colors"
+    },
+    {
+      "class": "hover:text-white transition-colors",
+      "href": "/about"
+    },
+    {
+      "class": "hover:text-white transition-colors",
+      "href": "/services"
+    },
+    {
+      "class": "hover:text-white transition-colors",
+      "href": "/who-we-help"
+    },
+    {
+      "class": "hover:text-white transition-colors",
+      "href": "/contact"
+    },
+    {
+      "href": "https://www.linkedin.com/in/nagarjun-gopalakrishna-9104799a/",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "class": "text-slate-400 hover:text-white transition-colors underline underline-offset-2"
+    }
+  ],
+  "images": [
+    {
+      "alt": "Colours of Hope",
+      "width": "120",
+      "height": "137",
+      "decoding": "async",
+      "data-nimg": "1",
+      "class": "object-contain mix-blend-multiply",
+      "style": "color:transparent;width:120px;height:auto",
+      "srcset": "/_next/image?url=%2Flogo.jpeg&w=128&q=75 1x, /_next/image?url=%2Flogo.jpeg&w=256&q=75 2x",
+      "src": "/_next/image?url=%2Flogo.jpeg&w=256&q=75"
+    },
+    {
+      "alt": "Colours of Hope",
+      "width": "80",
+      "height": "91",
+      "decoding": "async",
+      "data-nimg": "1",
+      "class": "object-contain mix-blend-multiply",
+      "style": "color:transparent;width:80px;height:auto",
+      "srcset": "/_next/image?url=%2Flogo.jpeg&w=96&q=75 1x, /_next/image?url=%2Flogo.jpeg&w=256&q=75 2x",
+      "src": "/_next/image?url=%2Flogo.jpeg&w=256&q=75"
+    }
+  ]
+}

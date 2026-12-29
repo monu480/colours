@@ -1,0 +1,1 @@
+PASS: 709 static and DOM assertions.

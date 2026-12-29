@@ -1,0 +1,171 @@
+{
+  "url": "https://colours-of-hope-website.vercel.app/about",
+  "text": "About Us | Colours of Hope\nAcceptance ★ Patience ★ UnderstandingHomeAbout UsOur StoryVision & MissionOur DirectorWhy We're DifferentOur TeamServicesAssessmentsAcademic SkillsDaily LivingSocial SkillsExecutive FunctioningOccupational TherapyThe Smile SquadParental CounsellingGalleryWho We HelpAnnouncementsGet in Touch\nAbout Us\n'Colours of Hope' started in December 2018 with a vision to have a place where every child is understood, loved and accepted the way they are. A space where children of unique mindsets, capabilities and differences come together. It started as an evening center by our founder Yashwardhini Chauhan to help school going children with average & above average intelligence, invisible disability like Specific Learning Disabilities (Dyslexia, Dyscalculia, Dysgraphia & Dyspraxia), ADHD, ASD (Autism Spectrum Disorders), GDD (Global Developmental Delay), borderline intelligence & learning gaps.\nIn 2024 we finally started it as a full-fledged center with various programs and activities like Academic Skill Development Program for languages & Math (specially curated in-house & using specialized techniques to teach children with Dyslexia), Activities of Daily Living, Social Skills Training Program (designed in-house for Indian children), and Occupational Therapy and Sensory Integration Program.\nAll these programs are provided by making an Individualized plan for each child that comes to us. Ours is a 1:1 teaching methodology — one teacher to one child. We use multi-sensory approach, learning styles, integrated and experiential learning methodologies, and programs are provided both offline & online.\nOur Vision\nTo build a future globally where no child with special needs is left behind, transforming lives from darkness to hope, opportunity and resilience.Our Mission\nIt is our mission to move away from the medical model to a strength-based approach and bridge the gap ensuring every child has tools to thrive in a world that needs their unique perspective. To make India Inclusive by helping maximum children with special needs (specially with invisible disability) and changing perspective around them by creating increased awareness, acceptance and understanding. To advocate for the neurodiversity movement and bring about transformative change in society.\nFrom the Director's Desk\nYashwardhini Chauhan\nBorn from a Mother's Search, Driven by a Child's Gift\nColours of Hope was envisioned by Yashwardhini Chauhan from her own life and experiences of being a mother of a child with Autism and high cognitive abilities (2e, twice exceptional). Her struggle in an education system with a lot of resistance towards accepting and understanding neurodiverse children, and her professional experience as a school counsellor in Jaipur finding a dearth of good special education needs centres in the city.\nMy Story\nAfter realising my son wasn't made for the system, I applied to over 25 alternative schools across the country but somehow things did not work out for us. The education system in which my child was faced with regressive mindsets, and a system that saw 'behaviour problems' where there was actually brilliance and a different way of looking at life. Even after my training in Psychology and Special Education, like most parents I have gone through a lot of struggle and a stock of difficult experiences. Have knocked doors of doctors and hospitals and none of them making much sense — knowing very well that there is something missing and still not being able to point it out.\nA decade ago, not much awareness was there in the field of Autism with higher cognitive abilities and it was easy to blame a single parent struggling to make ends meet in an unforgiving atmosphere of education, the medical fraternity and society at large.\nSo now when parents come to me I know exactly what is going through their minds and how they are feeling. I can empathize with them as I have experienced their turmoil and frustration, their desperate searching for light in the darkness. I strongly feel that no parent should have to wait for their child to be understood, to suffer and to fight with a system of resistance and refusal in understanding neurodiverse children. This being the main goal and vision — we created our own center.\n“No parent should have to wait for their child to be understood.”\nWhy We Are Different\nUnlike traditional remedial centres, we don't treat children as problems to be fixed. We build on strengths, celebrate effort, and treat every family as a partner. Our approach is holistic, joyful, and rooted in the belief that progress looks different for every child — and all of it counts.\nOur Team\nWe are a team of dedicated professionals & experts working together to assist neurodiverse children.\nSpecial Educators\nPsychologists\nOccupational Therapist\nVolunteersA Community, Not Just a Centre\nWe are a small family and we all celebrate together. Our children also learn about charity and the joy of giving by regularly visiting underprivileged shelters & homes.\nBirthdays\nIndian Festivals\nThe children are taught how to decorate, create things for decoration and celebrate. It teaches children life skills and learning cultural and religious traditions.\nCity & Outstation Trips\nCharity Visits to Shelters & Homes\nSocial Skills Training\nOne of the few Special Needs Centers in the country offering social emotional skills training.\nEmpowering Communities: we provide support and awareness to our parents and their families by organising a monthly Free Parent Support Program (online and offline) on one Saturday.\nWhere every child is understood, loved and accepted\nQuick Links\nAbout Us\nServices\nWho We Help\nContact\nContact\nJaipur, Rajasthan, India\n© 2026 Colours of Hope. All rights reserved.\nWebsite developed by Nagarjun Gopalakrishna",
+  "links": [
+    {
+      "class": "flex flex-col items-center shrink-0",
+      "href": "/"
+    },
+    {
+      "class": "px-3 py-2 rounded-lg text-sm font-medium transition-colors text-slate-600 hover:bg-orange-50 hover:text-orange-700",
+      "href": "/"
+    },
+    {
+      "class": "flex items-center gap-1 px-3 py-2 rounded-lg text-sm font-medium transition-colors bg-green-100 text-green-700",
+      "href": "/about"
+    },
+    {
+      "class": "block px-4 py-2 text-sm text-slate-600 transition-colors hover:bg-green-50 hover:text-green-700",
+      "href": "/about#story"
+    },
+    {
+      "class": "block px-4 py-2 text-sm text-slate-600 transition-colors hover:bg-green-50 hover:text-green-700",
+      "href": "/about#vision"
+    },
+    {
+      "class": "block px-4 py-2 text-sm text-slate-600 transition-colors hover:bg-green-50 hover:text-green-700",
+      "href": "/about#director"
+    },
+    {
+      "class": "block px-4 py-2 text-sm text-slate-600 transition-colors hover:bg-green-50 hover:text-green-700",
+      "href": "/about#different"
+    },
+    {
+      "class": "block px-4 py-2 text-sm text-slate-600 transition-colors hover:bg-green-50 hover:text-green-700",
+      "href": "/about#team"
+    },
+    {
+      "class": "flex items-center gap-1 px-3 py-2 rounded-lg text-sm font-medium transition-colors text-slate-600 hover:bg-blue-50 hover:text-blue-700",
+      "href": "/services"
+    },
+    {
+      "class": "block px-4 py-2 text-sm text-slate-600 transition-colors hover:bg-blue-50 hover:text-blue-700",
+      "href": "/services#assessments"
+    },
+    {
+      "class": "block px-4 py-2 text-sm text-slate-600 transition-colors hover:bg-blue-50 hover:text-blue-700",
+      "href": "/services#academic"
+    },
+    {
+      "class": "block px-4 py-2 text-sm text-slate-600 transition-colors hover:bg-blue-50 hover:text-blue-700",
+      "href": "/services#adl"
+    },
+    {
+      "class": "block px-4 py-2 text-sm text-slate-600 transition-colors hover:bg-blue-50 hover:text-blue-700",
+      "href": "/services#social"
+    },
+    {
+      "class": "block px-4 py-2 text-sm text-slate-600 transition-colors hover:bg-blue-50 hover:text-blue-700",
+      "href": "/services#executive-functioning"
+    },
+    {
+      "class": "block px-4 py-2 text-sm text-slate-600 transition-colors hover:bg-blue-50 hover:text-blue-700",
+      "href": "/services#ot"
+    },
+    {
+      "class": "block px-4 py-2 text-sm text-slate-600 transition-colors hover:bg-blue-50 hover:text-blue-700",
+      "href": "/services#smile-squad"
+    },
+    {
+      "class": "block px-4 py-2 text-sm text-slate-600 transition-colors hover:bg-blue-50 hover:text-blue-700",
+      "href": "/services#parental-counselling"
+    },
+    {
+      "class": "px-3 py-2 rounded-lg text-sm font-medium transition-colors text-slate-600 hover:bg-yellow-50 hover:text-yellow-700",
+      "href": "/gallery"
+    },
+    {
+      "class": "px-3 py-2 rounded-lg text-sm font-medium transition-colors text-slate-600 hover:bg-violet-50 hover:text-violet-700",
+      "href": "/who-we-help"
+    },
+    {
+      "class": "px-3 py-2 rounded-lg text-sm font-medium transition-colors text-slate-600 hover:bg-pink-50 hover:text-pink-700",
+      "href": "/#announcements"
+    },
+    {
+      "class": "ml-2 bg-orange-400 hover:bg-orange-500 text-white text-sm font-semibold px-4 py-2 rounded-xl transition-colors",
+      "href": "/contact"
+    },
+    {
+      "href": "https://www.instagram.com/cohspecialeducationcenter?igsh=MWpkaGcyaXgycWw3Mg==",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "aria-label": "Instagram",
+      "class": "text-slate-400 hover:text-white transition-colors"
+    },
+    {
+      "href": "https://www.facebook.com/SpecialEducationNeedsGroup",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "aria-label": "Facebook",
+      "class": "text-slate-400 hover:text-white transition-colors"
+    },
+    {
+      "href": "https://www.linkedin.com/in/yashwardhini-chauhan-340a8810b/",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "aria-label": "LinkedIn",
+      "class": "text-slate-400 hover:text-white transition-colors"
+    },
+    {
+      "href": "https://x.com/coh83652?t=bMvb0PiIdy04FokQuWqUng&s=08",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "aria-label": "X (Twitter)",
+      "class": "text-slate-400 hover:text-white transition-colors"
+    },
+    {
+      "href": "https://open.spotify.com/episode/2FDYu7L6scRVHRitC8sGP1?si=W_NS_l7mRuCCv_AYmFY4mg&context=spotify%3Ashow%3A1iSABlXMLocVnU20ywQqKu",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "aria-label": "Spotify — Ummed ki Udaan",
+      "class": "text-slate-400 hover:text-white transition-colors"
+    },
+    {
+      "class": "hover:text-white transition-colors",
+      "href": "/about"
+    },
+    {
+      "class": "hover:text-white transition-colors",
+      "href": "/services"
+    },
+    {
+      "class": "hover:text-white transition-colors",
+      "href": "/who-we-help"
+    },
+    {
+      "class": "hover:text-white transition-colors",
+      "href": "/contact"
+    },
+    {
+      "href": "https://www.linkedin.com/in/nagarjun-gopalakrishna-9104799a/",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "class": "text-slate-400 hover:text-white transition-colors underline underline-offset-2"
+    }
+  ],
+  "images": [
+    {
+      "alt": "Colours of Hope",
+      "width": "120",
+      "height": "137",
+      "decoding": "async",
+      "data-nimg": "1",
+      "class": "object-contain mix-blend-multiply",
+      "style": "color:transparent;width:120px;height:auto",
+      "srcset": "/_next/image?url=%2Flogo.jpeg&w=128&q=75 1x, /_next/image?url=%2Flogo.jpeg&w=256&q=75 2x",
+      "src": "/_next/image?url=%2Flogo.jpeg&w=256&q=75"
+    },
+    {
+      "alt": "Colours of Hope",
+      "width": "80",
+      "height": "91",
+      "decoding": "async",
+      "data-nimg": "1",
+      "class": "object-contain mix-blend-multiply",
+      "style": "color:transparent;width:80px;height:auto",
+      "srcset": "/_next/image?url=%2Flogo.jpeg&w=96&q=75 1x, /_next/image?url=%2Flogo.jpeg&w=256&q=75 2x",
+      "src": "/_next/image?url=%2Flogo.jpeg&w=256&q=75"
+    }
+  ]
+}
